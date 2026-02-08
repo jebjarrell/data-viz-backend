@@ -11,3 +11,6 @@ build/
 .pytest_cache/
 .coverage
 htmlcov/
+.cache/
+node_modules/
+frontend/dist/
